@@ -1,1 +1,1 @@
-Welcome to the gestion wiki!
+https://baimard.github.io/gestion
